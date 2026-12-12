@@ -2224,3 +2224,6 @@ img { max-width: 100%; display: block; }
   opacity: 1;
   transform: translate(-50%, 0);
 }
+
+/* hidragon 이전: 작은 화면에서 Scroll 표시가 버튼과 겹치지 않게 */
+@media (max-width:640px), (max-height:760px){.hero5-scroll{display:none}}
