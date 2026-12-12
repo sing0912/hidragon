@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIDRAGON — 모바일 앱 스튜디오</title>
+<meta name="description" content="HIDRAGON은 일상에 작은 즐거움을 더하는 모바일 앱을 만듭니다. 걸어서 스도쿠, PetPro.">
+<link rel="icon" href="assets/sudoku-icon.png">
+<style>
+  :root{--ink:#2b1d12;--muted:#6f5a48;--paper:#fbf6ee;--card:#ffffff;--line:#eadfce;--honey:#e8a93b;--wood:#5a3e2b;--leaf:#557a38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+  a{color:var(--wood)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);background:rgba(251,246,238,.92);position:sticky;top:0;backdrop-filter:blur(6px);z-index:2}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;letter-spacing:.14em;font-size:20px;color:var(--wood);text-decoration:none}
+  nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--ink)}
+  .hero{padding:96px 0 72px}
+  .hero h1{font-size:clamp(34px,5vw,54px);line-height:1.2;margin:0 0 18px;letter-spacing:-.02em}
+  .hero h1 span{color:var(--honey)}
+  .hero p{font-size:19px;color:var(--muted);max-width:640px;margin:0}
+  .hero .en{font-size:15px;margin-top:10px}
+  section{padding:56px 0}
+  h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 32px}
+  .app{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px;margin-bottom:28px;display:grid;grid-template-columns:120px 1fr;gap:28px}
+  .app img.icon{width:120px;height:120px;border-radius:26px;box-shadow:0 6px 18px rgba(60,40,20,.15)}
+  .app h3{margin:0 0 4px;font-size:24px}
+  .tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:999px;background:#f3e7d3;color:var(--wood);margin:0 6px 10px 0}
+  .tag.live{background:#e4efd8;color:var(--leaf)}
+  .app ul{margin:12px 0 16px;padding-left:20px;color:var(--muted)}
+  .shots{display:flex;gap:12px;overflow-x:auto;padding:6px 2px 4px;grid-column:1/-1}
+  .shots img{height:300px;border-radius:14px;border:1px solid var(--line);flex:none}
+  .links a{display:inline-block;margin-right:16px;font-size:15px}
+  .about p{max-width:720px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px}
+  footer .biz span{display:inline-block;margin-right:16px}
+  @media (max-width:640px){.app{grid-template-columns:1fr;padding:24px}.app img.icon{width:88px;height:88px}nav a{margin-left:14px}.shots img{height:240px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">HIDRAGON</a>
+  <nav><a href="#apps">앱</a><a href="#about">소개</a><a href="#contact">문의</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <h1>일상에 <span>작은 즐거움</span>을 더하는<br>모바일 앱을 만듭니다.</h1>
+  <p>HIDRAGON은 걷기, 퍼즐, 반려동물처럼 매일 마주하는 순간을 더 즐겁게 만드는 앱을 기획하고 개발합니다.</p>
+  <p class="en">HIDRAGON builds mobile apps that add a little joy to everyday life.</p>
+</div>
+
+<section id="apps"><div class="wrap">
+  <h2>앱 포트폴리오</h2>
+  <p class="sub">Portfolio</p>
+
+  <article class="app">
+    <img class="icon" src="assets/sudoku-icon.png" alt="걸어서 스도쿠 아이콘">
+    <div>
+      <h3>걸어서 스도쿠 <small style="font-weight:400;color:var(--muted)">Walking Sudoku</small></h3>
+      <span class="tag live">Android · Google Play 테스트 중</span><span class="tag">iOS 준비 중</span><span class="tag">10개 언어</span>
+      <p>호두나무 숲에서 즐기는 9×9 클래식 스도쿠. 오늘 걸은 걸음이 힌트가 됩니다 — 1,000걸음마다 힌트 1개!</p>
+      <ul>
+        <li>아주 쉬움부터 매우 어려움까지 5단계, 모든 판은 추측 없이 논리로 풀려요</li>
+        <li>Health Connect 걸음 수 연동, 걸은 만큼 다람쥐가 나무를 올라요</li>
+        <li>메모·오답 표시·난이도별 최고 기록, 오프라인 플레이</li>
+        <li>걸음·건강 데이터는 기기 안에서만 계산하고 서버로 보내지 않아요</li>
+      </ul>
+      <div class="links"><a href="sudoku/privacy.html">개인정보처리방침</a></div>
+    </div>
+    <div class="shots">
+      <img src="assets/sudoku-1.jpg" alt="걸어서 스도쿠 인트로" loading="lazy">
+      <img src="assets/sudoku-2.jpg" alt="1,000걸음마다 힌트 1개" loading="lazy">
+      <img src="assets/sudoku-3.jpg" alt="걸은 만큼 다람쥐가 나무를 올라요" loading="lazy">
+      <img src="assets/sudoku-4.jpg" alt="완성 기록" loading="lazy">
+    </div>
+  </article>
+
+  <article class="app">
+    <img class="icon" src="assets/petpro-icon.png" alt="PetPro 아이콘">
+    <div>
+      <h3>PetPro <small style="font-weight:400;color:var(--muted)">반려동물 종합 케어</small></h3>
+      <span class="tag">Android · iOS · Web</span><span class="tag">개발 중</span>
+      <p>반려동물의 건강과 일상을 한곳에서 챙기는 종합 케어 서비스. 모바일 앱과 웹이 하나의 서비스로 연결됩니다.</p>
+      <ul>
+        <li>건강 기록과 리포트, 산책·활동 기록</li>
+        <li>AI 상담, 사진 일기, 반려인 커뮤니티</li>
+        <li>주변 시설 찾기, 펫시터 연결, 양육 비용 계산</li>
+      </ul>
+    </div>
+  </article>
+</div></section>
+
+<section id="about" class="about"><div class="wrap">
+  <h2>소개</h2>
+  <p class="sub">About</p>
+  <p>HIDRAGON은 기획부터 디자인, 개발, 출시와 운영까지 직접 하는 모바일 앱 스튜디오입니다. Android(Kotlin · Jetpack Compose)와 iOS(SwiftUI) 네이티브 앱, 그리고 Spring Boot · React 기반 웹 서비스를 만듭니다. 사용자의 개인정보는 꼭 필요한 만큼만 다루는 것을 원칙으로 합니다.</p>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <p><strong>HIDRAGON</strong> · 문의 <a href="mailto:hidragon79@gmail.com">hidragon79@gmail.com</a></p>
+  <!-- BIZ-INFO: 상호 · 대표자 · 사업자등록번호 · 주소 (사용자 확인 후 기입) -->
+  <p>© 2026 HIDRAGON. All rights reserved.</p>
+</div></footer>
+</body>
+</html>
