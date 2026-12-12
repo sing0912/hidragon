@@ -38,6 +38,16 @@
   footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px}
   footer .biz span{display:inline-block;margin-right:16px}
   @media (max-width:640px){.app{grid-template-columns:1fr;padding:24px}.app img.icon{width:88px;height:88px}nav a{margin-left:14px}.shots img{height:240px}}
+  .feat{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 18px;margin:16px 0 12px}
+  .feat div{background:#faf4ea;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+  .feat b{display:block;font-size:15px;margin-bottom:2px}
+  .feat span{color:var(--muted);font-size:14px;line-height:1.5}
+  .note{font-size:14px;color:var(--muted)}
+  .stores{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+  .store{background:var(--wood);color:#fff !important;text-decoration:none;padding:9px 16px;border-radius:12px;font-weight:600;font-size:15px}
+  .store:hover{opacity:.9}
+  .more{margin-left:6px;font-weight:600}
+  @media (max-width:640px){.feat{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -83,14 +93,32 @@
     <img class="icon" src="assets/petpro-icon.png" alt="펫 프로 아이콘">
     <div>
       <h3>펫 프로 <small style="font-weight:400;color:var(--muted)">PetPro · 반려동물 종합 케어</small></h3>
-      <span class="tag live">Android · Google Play 출시</span><span class="tag">Web</span>
-      <p>반려동물과 함께하는 스마트 케어. 반려동물의 건강과 일상을 한곳에서 챙기고, 모바일 앱과 웹이 하나의 서비스로 연결됩니다.</p>
-      <ul>
-        <li>건강 기록과 리포트, 산책·활동 기록</li>
-        <li>AI 상담, 사진 일기, 반려인 커뮤니티</li>
-        <li>주변 시설 찾기, 펫시터 연결, 양육 비용 계산</li>
-      </ul>
-      <div class="links"><a href="https://play.google.com/store/apps/details?id=com.petpro.petpro" target="_blank" rel="noopener">Google Play에서 보기</a></div>
+      <span class="tag live">Google Play 출시</span><span class="tag live">App Store 출시</span><span class="tag">라이프스타일 · 건강</span>
+      <p><strong>반려동물과의 하루를 더 건강하고 특별하게.</strong> 강아지·고양이 등 반려동물의 건강 관리부터 산책, AI 상담까지 하나의 앱에서 관리하는 반려동물 종합 케어 앱입니다.</p>
+      <div class="feat">
+        <div><b>🩺 건강 관리</b><span>체중·접종·의료 기록을 한눈에, 사진으로 체형(BCS) 평가, 맞춤 사료 급여량 계산</span></div>
+        <div><b>🐾 GPS 산책 트래킹</b><span>경로·거리·시간·칼로리·걸음 수 기록, 사진과 메모를 남기는 산책 일기, 나만의 코스</span></div>
+        <div><b>💬 AI 반려 상담</b><span>다정한 친구·수의사·귀여운 댕댕이, 3가지 페르소나와 대화</span></div>
+        <div><b>✨ AI 소울 캐릭터</b><span>간단한 설문으로 우리 아이의 AI 분신을 만들고 사진으로 캐릭터 이미지 생성</span></div>
+        <div><b>📸 포토 다이어리</b><span>산책 중 찍은 사진으로 추억을 일기처럼 저장</span></div>
+        <div><b>💰 반려 비용 계산기</b><span>견종별 예상 수명에 따른 생애 반려 비용을 미리 계산</span></div>
+      </div>
+      <p class="note">데이터는 기기에 안전하게 저장되며, 원할 때 구글 드라이브로 직접 백업할 수 있습니다.</p>
+      <div class="stores">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.petpro.petpro" target="_blank" rel="noopener">▶ Google Play</a>
+        <a class="store" href="https://apps.apple.com/kr/app/petpro/id6791611368" target="_blank" rel="noopener"> App Store</a>
+        <a class="more" href="petpro/">펫 프로 소개 페이지 →</a>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="assets/petpro/shot-1.jpg" alt="펫 프로 산책 홈" loading="lazy">
+      <img src="assets/petpro/shot-2.jpg" alt="펫 프로 건강 현황" loading="lazy">
+      <img src="assets/petpro/shot-3.jpg" alt="펫 프로 산책 기록 달력" loading="lazy">
+      <img src="assets/petpro/shot-4.jpg" alt="펫 프로 AI 소울" loading="lazy">
+      <img src="assets/petpro/shot-5.jpg" alt="펫 프로 자동 산책 감지" loading="lazy">
+      <img src="assets/petpro/shot-6.jpg" alt="펫 프로 산책 요약" loading="lazy">
+      <img src="assets/petpro/shot-7.jpg" alt="펫 프로 산책 통계" loading="lazy">
+      <img src="assets/petpro/shot-8.jpg" alt="펫 프로 포토 다이어리" loading="lazy">
     </div>
   </article>
 </div></section>

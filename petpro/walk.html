@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="images/manifest.json">
+  <title>강아지 산책 기록 앱 | 펫프로 - GPS트래킹·칼로리·자동감지·코스공유</title>
+  <meta name="description" content="실시간 GPS로 강아지 산책 경로, 거리, 칼로리를 자동 기록. 자동 산책 감지, 본포인트 리워드, 날씨 기반 추천까지. 매일의 산책을 더 즐겁게. 펫프로 무료 다운로드.">
+  <meta name="keywords" content="강아지 산책, 산책 기록, GPS 트래킹, 산책 앱, 반려동물 산책, 칼로리 계산, 산책 코스, 산책 추천, 날씨 산책, 본포인트, 펫프로">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hidragon.net/petpro/walk">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GPS 산책 트래킹 | 펫프로 (PetPro)">
+  <meta property="og:description" content="실시간 GPS 산책 기록, 자동 감지, 본포인트 리워드, 날씨 추천. 산책이 더 즐거워집니다.">
+  <meta property="og:image" content="https://hidragon.net/petpro/images/og-walk.jpg">
+  <meta property="og:url" content="https://hidragon.net/petpro/walk">
+  <meta property="og:site_name" content="펫프로 (PetPro)">
+  <meta property="og:locale" content="ko_KR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GPS 산책 트래킹 | 펫프로">
+  <meta name="twitter:description" content="실시간 GPS 산책 기록, 자동 감지, 본포인트, 날씨 추천. 매일 산책이 즐거워져요.">
+  <meta name="twitter:image" content="https://hidragon.net/petpro/images/og-walk.jpg">
+
+  <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "GPS 산책 트래킹 - 펫프로",
+    "description": "실시간 GPS 산책 경로 기록, 자동 감지, 본포인트 리워드, 날씨 기반 추천",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "펫프로 (PetPro)",
+      "url": "https://petpro.kr"
+    },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hidragon.net/petpro/"},
+        {"@type": "ListItem", "position": 2, "name": "산책 트래킹", "item": "https://hidragon.net/petpro/walk"}
+      ]
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header5 scrolled">
+  <div class="container">
+    <a href="index.html" class="logo5">
+      <div class="logo-dot">
+        <img src="images/apple-touch-icon.png" alt="펫프로 로고">
+      </div>
+      <span>Pet<span class="logo-light">Pro</span></span>
+    </a>
+    <nav class="nav5">
+      <a href="health.html">건강관리</a>
+      <a href="walk.html">산책 트래킹</a>
+      <a href="ai.html">AI 기능</a>
+      <a href="index.html#download">주변시설</a>
+      <a href="calculator.html">비용 계산기</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">
+          커뮤니티
+          <svg class="nav-dropdown-caret" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5l3 3 3-3"/></svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+        </div>
+      </div>
+    </nav>
+    <a href="index.html#download" class="header-cta5">앱 다운로드</a>
+    <button class="mobile-toggle5" aria-label="메뉴">
+      <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2" style="display:none"><path d="M6 6l12 12M6 18L18 6"/></svg>
+    </button>
+  </div>
+  <div class="mobile-nav5">
+    <a href="health.html">건강관리</a>
+    <a href="walk.html">산책 트래킹</a>
+    <a href="ai.html">AI 기능</a>
+    <a href="index.html#download">주변시설</a>
+    <a href="calculator.html">비용 계산기</a>
+    <div class="mobile-nav-group">커뮤니티</div>
+    <a href="index.html#download">앱 다운로드</a>
+  </div>
+</header>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero5" style="background-image:url('images/hero-places.jpg');">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="reveal">
+      <div class="hero5-badge">
+        <span class="dot"></span>
+        Walk Tracking
+      </div>
+      <h1>매일의 산책을<br>특별하게 기록하세요</h1>
+      <p>실시간 GPS 트래킹으로 산책 경로, 거리, 칼로리를 자동 기록.<br>산책이 더 즐겁고 의미 있어집니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ICON CARD SECTION ===== -->
+<section class="icon-card-section">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Core Features</p>
+      <h2 class="section-heading">산책의 모든 순간을 기록</h2>
+      <p class="section-desc">산책을 더 스마트하고 즐겁게 만들어주는 핵심 기능들입니다.</p>
+    </div>
+    <div class="icon-card-grid">
+      <div class="icon-card reveal reveal-delay-1">
+        <div class="icon-wrap bg-orange">📍</div>
+        <h3>GPS 실시간 추적</h3>
+        <p>산책 경로를 실시간으로 지도에 표시. 거리, 속도, 시간을 자동 측정</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-2">
+        <div class="icon-wrap bg-green">🤖</div>
+        <h3>자동 산책 감지</h3>
+        <p>가속도 센서로 산책 시작을 자동 감지. 기록을 놓치지 않습니다</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-3">
+        <div class="icon-wrap bg-blue">📸</div>
+        <h3>산책 사진 갤러리</h3>
+        <p>산책 중 찍은 사진을 경로 위에 자동 배치. 추억을 지도로 간직하세요</p>
+      </div>
+      <div class="icon-card reveal reveal-delay-4">
+        <div class="icon-wrap bg-purple">🗺️</div>
+        <h3>나만의 코스</h3>
+        <p>자주 걷는 산책 코스를 저장하고, 다른 보호자들의 추천 코스도 탐색</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DETAIL SECTION (ZIGZAG) ===== -->
+<section class="detail-section">
+  <div class="container">
+    <!-- Detail 1 -->
+    <div class="detail-item reveal">
+      <div class="detail-text">
+        <div class="detail-num">01</div>
+        <h3>본포인트 리워드로<br>산책이 더 즐거워져요</h3>
+        <p>산책할 때마다 본포인트가 적립됩니다. 거리, 시간, 규칙성에 따라 포인트가 달라지며, 적립한 포인트로 다양한 혜택을 받을 수 있습니다.</p>
+        <div class="detail-tags">
+          <span class="detail-tag">본포인트</span>
+          <span class="detail-tag">리워드</span>
+          <span class="detail-tag">목표 달성</span>
+        </div>
+      </div>
+      <div class="detail-image">
+        <img src="images/andrew-s-ouo1hbizWwo-unsplash.jpg" alt="본포인트 리워드">
+      </div>
+    </div>
+
+    <!-- Detail 2 (reverse) -->
+    <div class="detail-item reverse reveal">
+      <div class="detail-text">
+        <div class="detail-num">02</div>
+        <h3>산책 패턴 분석으로<br>건강한 습관 만들기</h3>
+        <p>주간/월간 산책 통계, 선호 시간대, 평균 거리 등을 분석합니다. 산책 캘린더로 꾸준함을 확인하고, 목표를 설정하여 건강한 습관을 만들어가세요.</p>
+        <div class="detail-tags">
+          <span class="detail-tag">패턴 분석</span>
+          <span class="detail-tag">산책 캘린더</span>
+          <span class="detail-tag">목표 설정</span>
+        </div>
+      </div>
+      <div class="detail-image">
+        <img src="images/yogendra-singh-K8JxScoZb4A-unsplash.jpg" alt="산책 패턴 분석">
+      </div>
+    </div>
+
+    <!-- Detail 3 -->
+    <div class="detail-item reveal">
+      <div class="detail-text">
+        <div class="detail-num">03</div>
+        <h3>날씨 기반<br>스마트 산책 추천</h3>
+        <p>실시간 날씨 정보와 품종별 온도 민감도를 분석하여 최적의 산책 시간을 추천합니다. 폭염, 한파 경고로 우리 아이를 안전하게 보호하세요.</p>
+        <div class="detail-tags">
+          <span class="detail-tag">날씨 연동</span>
+          <span class="detail-tag">온도 알림</span>
+          <span class="detail-tag">품종별 추천</span>
+        </div>
+      </div>
+      <div class="detail-image">
+        <img src="images/helena-lopes-bWqBUvD9sK8-unsplash.jpg" alt="날씨 기반 산책 추천">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS SECTION ===== -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-top reveal">
+      <p class="section-label">By the Numbers</p>
+      <h2 class="section-heading">숫자로 보는 산책 트래킹</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-number" data-count="100">0</div>
+        <div class="stat-label">GPS 정확도 %</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-number" data-count="5">0</div>
+        <div class="stat-label">배터리 소모 (1시간) %</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-number" data-count="365">0</div>
+        <div class="stat-label">산책 캘린더 기록 일</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-4">
+        <div class="stat-number" data-count="30">0</div>
+        <div class="stat-label">산책 공유 템플릿 +</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HIGHLIGHT SECTION with INFO BANNER ===== -->
+<section class="highlight-section">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Share</p>
+      <h2 class="section-heading">산책 기록을 공유하세요</h2>
+    </div>
+    <div class="info-banner reveal">
+      <div>
+        <h4>인스타그램/카드 공유</h4>
+        <p>산책 기록을 예쁜 카드로 만들어 SNS에 공유하세요.</p>
+      </div>
+      <a href="#">자세히 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ SECTION ===== -->
+<section class="faq5-section">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-heading">자주 묻는 질문</h2>
+    </div>
+    <div class="faq5-list">
+      <div class="faq5-item reveal">
+        <button class="faq5-question">
+          산책 트래킹 중 앱을 꺼도 되나요?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq5-answer">
+          <div class="faq5-answer-inner">
+            네, 백그라운드에서도 GPS 추적이 계속됩니다. 배터리 절약 모드에서도 경로가 정상적으로 기록됩니다.
+          </div>
+        </div>
+      </div>
+      <div class="faq5-item reveal">
+        <button class="faq5-question">
+          자동 산책 감지는 어떻게 작동하나요?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq5-answer">
+          <div class="faq5-answer-inner">
+            스마트폰의 가속도 센서와 활동 인식 기술을 사용합니다. 걷기 패턴을 감지하면 자동으로 산책 기록을 시작하고, 멈추면 자동으로 종료합니다.
+          </div>
+        </div>
+      </div>
+      <div class="faq5-item reveal">
+        <button class="faq5-question">
+          본포인트는 어떻게 사용하나요?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq5-answer">
+          <div class="faq5-answer-inner">
+            산책 거리와 규칙성에 따라 본포인트가 적립됩니다. 적립된 포인트는 앱 내 다양한 혜택과 뱃지 획득에 사용할 수 있습니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Download</p>
+      <h2 class="section-heading">지금 시작하세요</h2>
+      <p class="cta-desc">반려동물과의 모든 순간을 더 특별하게 만들어줄 펫프로.<br>지금 다운로드하고 스마트한 반려 생활을 시작하세요.</p>
+      <div class="cta-buttons">
+        <a href="https://apps.apple.com/app/id6791611368" target="_blank" rel="noopener noreferrer" data-ga-event="app_download_appstore" class="btn-cta primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.petpro.petpro" target="_blank" rel="noopener noreferrer" data-ga-event="app_download_googleplay" class="btn-cta primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.04c.17.3.44.52.77.59.1.02.2.03.3.03.23 0 .46-.07.66-.21L7.44 22h9.12l2.53 1.45c.2.14.43.21.66.21.1 0 .2-.01.3-.03.33-.07.6-.29.77-.59L22 21H2l1.18 2.04zM21.42 6.34C20.87 4.96 19.68 4 18.31 4H5.69c-1.37 0-2.56.96-3.11 2.34L1 10v9c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2v-9l-1.58-3.66zM8.5 17c-.83 0-1.5-.67-1.5-1.5S7.67 14 8.5 14s1.5.67 1.5 1.5S9.33 17 8.5 17zm7 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+          Google Play
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer5">
+  <div class="container">
+    <div class="footer5-top">
+      <div class="footer5-brand">
+        <div class="logo5">
+          <div class="logo-dot"><img src="images/apple-touch-icon.png" alt="펫프로 로고"></div>
+          <span>Pet<span class="logo-light">Pro</span></span>
+        </div>
+        <p>반려동물 종합 케어 앱.<br>반려 생활의 모든 것을 하나에서 관리하세요.</p>
+      </div>
+      <div class="footer5-col">
+        <h4>주요 기능</h4>
+        <a href="health.html">건강관리</a>
+        <a href="walk.html">산책 트래킹</a>
+        <a href="ai.html">AI 기능</a>
+        <a href="index.html#download">주변시설</a>
+      </div>
+      <div class="footer5-col">
+        <h4>더 알아보기</h4>
+        <a href="calculator.html">비용 계산기</a>
+        <a href="community.html">커뮤니티</a>
+        <a href="index.html#faq">자주 묻는 질문</a>
+        <a href="#">이용가이드</a>
+      </div>
+      <div class="footer5-col">
+        <h4>회사</h4>
+        <a href="#">회사 소개</a>
+        <a href="#">이용약관</a>
+        <a href="#">개인정보처리방침</a>
+        <a href="#">제휴 문의</a>
+      </div>
+    </div>
+    <div class="footer5-bottom">
+      <span>&copy; 2025 PetPro. All rights reserved.</span>
+      <div class="footer5-social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        <a href="#" aria-label="Blog"><svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button class="back-to-top" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="js/main.js"></script>
+
+</body>
+</html>
