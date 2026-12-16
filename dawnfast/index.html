@@ -43,6 +43,11 @@
   footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:14px;margin-top:24px}
   footer a{margin-right:14px}
   @media (max-width:640px){.wrap{padding:0 20px}.hero{grid-template-columns:1fr;gap:20px;padding:44px 20px 28px}.ring{width:96px;height:96px}.hero p{font-size:17px}.feat{grid-template-columns:1fr}nav a{margin-left:12px}}
+  .shots{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+  .shots figure{margin:0;flex:none;width:200px;scroll-snap-align:start}
+  .shots img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);display:block;background:#0c1312}
+  .shots figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.45}
+  @media (max-width:640px){.shots figure{width:170px}}
 </style>
 </head>
 <body>
@@ -67,6 +72,17 @@
     </div>
   </div>
 </div>
+
+<section><div class="wrap">
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><img src="/assets/dawnfast/en/shot-1.jpg" width="540" height="1080" alt="Timer — time left and when you can eat" loading="lazy"><figcaption>Timer — time left and when you can eat</figcaption></figure>
+    <figure><img src="/assets/dawnfast/en/shot-2.jpg" width="540" height="1080" alt="History — calendar of past fasts" loading="lazy"><figcaption>History — calendar of past fasts</figcaption></figure>
+    <figure><img src="/assets/dawnfast/en/shot-3.jpg" width="540" height="1080" alt="Stats — steps, distance and activity" loading="lazy"><figcaption>Stats — steps, distance and activity</figcaption></figure>
+    <figure><img src="/assets/dawnfast/en/shot-4.jpg" width="540" height="1080" alt="Stats — optional weight log" loading="lazy"><figcaption>Stats — optional weight log</figcaption></figure>
+    <figure><img src="/assets/dawnfast/en/shot-5.jpg" width="540" height="1080" alt="Settings — plan, notifications, region" loading="lazy"><figcaption>Settings — plan, notifications, region</figcaption></figure>
+  </div>
+</div></section>
 
 <section><div class="wrap">
   <h2>What it does</h2>
