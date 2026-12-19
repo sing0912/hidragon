@@ -6,7 +6,21 @@
   <atom:link href="https://hidragon.net/petswalk/guide/rss.xml" rel="self" type="application/rss+xml"/>
   <description>강아지 산책 시간과 횟수, 계절별 개 산책, 반려견 건강 체크리스트, 강아지 비만과 사료량, 예방접종 시기를 정리한 가이드</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 19 Dec 2026 15:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 20:00:00 +0900</lastBuildDate>
+  <item>
+    <title>강아지 비만도·적정 체중·사료량 계산기</title>
+    <link>https://hidragon.net/petswalk/guide/dog-calculator/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/dog-calculator/</guid>
+    <description>강아지 비만도(BCS) 자가 체크, 적정 체중 추정, 하루 칼로리와 사료량을 한 번에 계산해 보세요. 입력값은 저장되지 않아요.</description>
+    <pubDate>Sat, 19 Dec 2026 20:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>강아지 산책 기록 앱 고르는 법 — 무료 반려견 산책 앱 체크리스트</title>
+    <link>https://hidragon.net/petswalk/guide/walk-app/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/walk-app/</guid>
+    <description>강아지 산책 기록 앱 고르는 법. 자동 기록·배터리·광고·백업·개인정보·여러 마리 지원까지, 무료 산책 앱 체크리스트를 정리했어요.</description>
+    <pubDate>Sat, 19 Dec 2026 20:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>견종별 강아지 산책 시간과 운동량 — 말티즈·푸들부터 대형견까지</title>
     <link>https://hidragon.net/petswalk/guide/breed-exercise/</link>
