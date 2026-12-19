@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>펫츠워크 - 강아지 산책 기록 &amp; 반려견 산책 앱 | 폰을 흔들면 산책 시작</title>
-<meta name="description" content="폰을 흔들면 바로 강아지 산책 시작! 펫츠워크는 GPS 산책 지도·만보기·자동 산책으로 개 산책을 기록하고, 체중·예방접종·진료까지 챙기는 반려견 산책 앱이에요. 광고 없음, Google Play 무료.">
-<meta name="keywords" content="펫츠워크, PetsWalk, 강아지 산책, 개 산책, 반려견 산책, 강아지 산책 앱, 산책 기록, 만보기, 반려견 만보기, 강아지 건강수첩, 동물병원 찾기, 반려견 공원">
+<meta name="description" content="폰을 흔들면 바로 강아지 산책 시작! 펫츠워크는 GPS 산책 지도·만보기·자동 산책으로 개 산책을 기록하고, 체중·예방접종·진료까지 강아지 건강을 챙기는 반려견 산책 앱이에요. 광고 없음, Google Play 무료.">
+<meta name="keywords" content="펫츠워크, PetsWalk, 강아지 산책, 개 산책, 반려견 산책, 강아지 산책 앱, 산책 기록, 만보기, 반려견 만보기, 강아지 건강, 반려견 건강, 강아지 건강수첩, 강아지 산책 시간, 산책 통계, 동물병원 찾기, 반려견 공원">
 <meta name="robots" content="index, follow">
 <meta name="naver-site-verification" content="369380da85ae8e1eedc776f29d09291d32959de0">
 <link rel="canonical" href="https://hidragon.net/petswalk/">
@@ -107,6 +107,7 @@
   .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px}
   .card h3{margin:0 0 8px;font-size:18px}
+  .card h3 a{text-decoration:none}
   .card p{margin:0 0 6px;color:var(--muted);font-size:15px}
   .card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
   .card li{margin:3px 0}
@@ -135,7 +136,7 @@
 <body>
 <header><div class="wrap">
   <a class="brand" href="./"><img src="../assets/petswalk/icon-192.png" alt="">펫츠워크</a>
-  <nav><a href="#features">기능</a><a href="#faq">FAQ</a><a href="en/" hreflang="en" lang="en">English</a><a href="../">HIDRAGON</a></nav>
+  <nav><a href="#features">기능</a><a href="guide/">산책·건강 가이드</a><a href="#faq">FAQ</a><a href="en/" hreflang="en" lang="en">English</a><a href="../">HIDRAGON</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -166,7 +167,7 @@
       <div class="card"><h3>🐾 GPS 산책 기록</h3>
         <p>산책 시작만 누르면 걸은 시간·거리·걸음 수·경로가 지도에 그대로 남아요. 여러 마리와 함께 나가도 한 번에 기록되고, 산책 중 찍은 사진은 지도 위 그 자리에 표시돼요.</p></div>
       <div class="card"><h3>👣 하루 걸음을 세는 만보기</h3>
-        <p>오늘 걸음 수를 홈 화면에서 바로 보고, 이번 주 산책 그래프로 우리 아이와 얼마나 걸었는지 한눈에 확인해요. 내 코스 저장과 완주 기록도 남아요.</p></div>
+        <p>오늘 걸음 수를 홈 화면에서 바로 보고, 건강 탭의 일·주·월 산책 통계 그래프로 우리 아이와 얼마나 걸었는지 지난주·지난달과 비교해 봐요. 내 코스 저장과 완주 기록도 남아요.</p></div>
       <div class="card"><h3>📸 산책 카드 &amp; 포토다이어리</h3>
         <p>경로와 사진으로 예쁜 산책 카드를 만들어 인스타그램 스토리나 메신저로 공유해요. 산책 사진은 날짜별로 모여 책처럼 넘겨 보는 강아지 다이어리가 되고, 메모가 없는 날엔 AI가 짧은 시를 지어 줘요.</p></div>
       <div class="card"><h3>💊 반려동물 건강수첩</h3>
@@ -204,6 +205,19 @@
     <p class="disclaimer">AI 답변과 체형(BCS) 점수는 참고용이며 수의사 진료를 대신하지 않습니다. 아프거나 걱정될 때는 꼭 동물병원에 문의하세요.</p>
   </section>
 
+  <section id="guide">
+    <h2>강아지 산책·반려견 건강 가이드</h2>
+    <p class="sub">산책 시간부터 건강 체크까지, 반려인이 자주 묻는 이야기를 정리했어요</p>
+    <div class="grid">
+      <div class="card"><h3><a href="guide/dog-walk/">강아지 산책 시간·횟수</a></h3><p>견종·나이별로 하루에 얼마나, 몇 번 걸으면 좋은지와 산책 준비물·매너.</p></div>
+      <div class="card"><h3><a href="guide/walk-weather/">여름·겨울 강아지 산책</a></h3><p>뜨거운 아스팔트와 열사병, 추운 날 산책 요령, 날씨 나쁜 날 실내 놀이.</p></div>
+      <div class="card"><h3><a href="guide/dog-health/">강아지 건강 체크리스트</a></h3><p>집에서 매일·매주 확인할 반려견 건강 신호와 바로 병원에 가야 할 증상.</p></div>
+      <div class="card"><h3><a href="guide/dog-obesity/">강아지 비만 체크(BCS)·사료량</a></h3><p>손으로 확인하는 체형 점수와 하루 필요 칼로리·급여량 계산법.</p></div>
+      <div class="card"><h3><a href="guide/dog-vaccination/">강아지 예방접종 시기</a></h3><p>종합백신·광견병·심장사상충 예방, 첫 산책은 언제부터 할까?</p></div>
+      <div class="card"><h3><a href="guide/">가이드 전체 보기 →</a></h3><p>강아지 산책과 강아지 건강 이야기를 계속 더해 갈게요.</p></div>
+    </div>
+  </section>
+
   <section id="faq" class="faq">
     <h2>자주 묻는 질문</h2>
     <p class="sub">FAQ</p>
@@ -233,7 +247,7 @@
 </main>
 
 <footer><div class="wrap">
-  <p class="links"><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="location-terms.html">위치기반서비스 이용약관</a><a href="mailto:hidragon79@gmail.com">문의 hidragon79@gmail.com</a></p>
+  <p class="links"><a href="guide/">산책·건강 가이드</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="location-terms.html">위치기반서비스 이용약관</a><a href="mailto:hidragon79@gmail.com">문의 hidragon79@gmail.com</a></p>
   <p class="biz"><span>상호: 하이드래곤</span><span>대표자: 박준형</span><span>사업자등록번호: 264-77-00488</span><br><span>사업장 주소: 서울특별시 관악구 관천로22길 41 101호</span></p>
   <p>© 2026 <a href="../">HIDRAGON</a>. All rights reserved.</p>
 </div></footer>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>펫츠워크 강아지 산책·반려견 건강 가이드</title>
+  <link>https://hidragon.net/petswalk/guide/</link>
+  <atom:link href="https://hidragon.net/petswalk/guide/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>강아지 산책 시간과 횟수, 계절별 개 산책, 반려견 건강 체크리스트, 강아지 비만과 사료량, 예방접종 시기를 정리한 가이드</description>
+  <language>ko</language>
+  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>강아지 산책 시간·횟수, 하루에 얼마나? 반려견 산책 완벽 가이드</title>
+    <link>https://hidragon.net/petswalk/guide/dog-walk/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/dog-walk/</guid>
+    <description>강아지 산책 시간과 횟수는 하루에 얼마나 필요할까요? 견종·나이별 반려견 산책 기준, 강아지 첫 산책 시기, 산책 준비물 체크리스트, 꼭 지켜야 할 개 산책 매너와 산책을 안 하면 생기는 일까지 한 번에 정리했어요.</description>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>여름·겨울 강아지 산책, 몇 도까지 괜찮을까? 날씨별 반려견 산책 요령</title>
+    <link>https://hidragon.net/petswalk/guide/walk-weather/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/walk-weather/</guid>
+    <description>여름 강아지 산책은 아스팔트 손등 테스트와 이른 아침·저녁 시간대가 핵심, 겨울 강아지 산책은 소형견·노령견 보온과 염화칼슘 발 관리가 핵심이에요. 강아지 열사병 신호와 비·미세먼지 날 실내 놀이까지 날씨별 반려견 산책 요령을 정리했어요.</description>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>강아지 건강 체크리스트 — 집에서 보는 반려견 건강 신호 12가지</title>
+    <link>https://hidragon.net/petswalk/guide/dog-health/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/dog-health/</guid>
+    <description>강아지 건강 체크, 집에서 이렇게 해 보세요. 매일 보는 식욕·배변·걸음걸이부터 매주 눈·귀·치아·발바닥, 매달 체중까지 반려견 건강관리 체크리스트와 강아지 아플 때 바로 병원에 가야 하는 응급 신호, 노령견 건강 포인트를 정리했어요.</description>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>강아지 비만 체크법(BCS)과 하루 사료량 계산 — 반려견 적정 체중 가이드</title>
+    <link>https://hidragon.net/petswalk/guide/dog-obesity/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/dog-obesity/</guid>
+    <description>강아지 비만인지 집에서 BCS(신체충실지수)로 확인하는 법, 체중별 하루 필요 칼로리와 사료 급여량 계산 예시, 간식 비율과 산책으로 하는 반려견 다이어트까지 적정 체중 관리법을 정리했어요.</description>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>강아지 예방접종 시기와 종류 총정리 — 종합백신·광견병·심장사상충까지</title>
+    <link>https://hidragon.net/petswalk/guide/dog-vaccination/</link>
+    <guid isPermaLink="true">https://hidragon.net/petswalk/guide/dog-vaccination/</guid>
+    <description>강아지 예방접종 시기와 종류를 한 번에 정리했어요. 기초 접종 일정 예시, 강아지 종합백신(DHPPL)과 광견병 접종, 추가 접종·항체가 검사, 심장사상충 예방, 첫 산책 시기와 접종 후 주의사항까지 알려드려요.</description>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+</channel>
+</rss>

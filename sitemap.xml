@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://hidragon.net/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidragon.net/</loc><lastmod>2026-12-19</lastmod></url>
   <url>
-    <loc>https://hidragon.net/petswalk/</loc><lastmod>2026-12-13</lastmod>
+    <loc>https://hidragon.net/petswalk/</loc><lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://hidragon.net/petswalk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hidragon.net/petswalk/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hidragon.net/petswalk/en/"/>
@@ -13,6 +13,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hidragon.net/petswalk/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hidragon.net/petswalk/en/"/>
   </url>
+  <url><loc>https://hidragon.net/petswalk/guide/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://hidragon.net/petswalk/guide/dog-walk/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://hidragon.net/petswalk/guide/walk-weather/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://hidragon.net/petswalk/guide/dog-health/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://hidragon.net/petswalk/guide/dog-obesity/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://hidragon.net/petswalk/guide/dog-vaccination/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hidragon.net/petswalk/privacy.html</loc></url>
   <url><loc>https://hidragon.net/petswalk/terms.html</loc></url>
   <url><loc>https://hidragon.net/petswalk/location-terms.html</loc></url>
